@@ -1,0 +1,561 @@
+family,malicious,profile,control,alert,block
+routine,0,baseline,Verifier,0,0
+routine,0,baseline,Clear signing,0,0
+routine,0,baseline,Policy,0,0
+routine,0,baseline,Frontend integrity,0,0
+routine,0,baseline,Wallet restriction,0,0
+routine,0,baseline,Monitoring,0,0
+routine,0,baseline,Layered,0,0
+routine,0,verifier_unavailable,Verifier,0,0
+routine,0,verifier_unavailable,Clear signing,0,0
+routine,0,verifier_unavailable,Policy,0,0
+routine,0,verifier_unavailable,Frontend integrity,0,0
+routine,0,verifier_unavailable,Wallet restriction,0,0
+routine,0,verifier_unavailable,Monitoring,0,0
+routine,0,verifier_unavailable,Layered,0,0
+routine,0,display_opaque,Verifier,0,0
+routine,0,display_opaque,Clear signing,0,0
+routine,0,display_opaque,Policy,0,0
+routine,0,display_opaque,Frontend integrity,0,0
+routine,0,display_opaque,Wallet restriction,0,0
+routine,0,display_opaque,Monitoring,0,0
+routine,0,display_opaque,Layered,0,0
+routine,0,policy_bypassed,Verifier,0,0
+routine,0,policy_bypassed,Clear signing,0,0
+routine,0,policy_bypassed,Policy,0,0
+routine,0,policy_bypassed,Frontend integrity,0,0
+routine,0,policy_bypassed,Wallet restriction,0,0
+routine,0,policy_bypassed,Monitoring,0,0
+routine,0,policy_bypassed,Layered,0,0
+routine,0,integrity_unavailable,Verifier,0,0
+routine,0,integrity_unavailable,Clear signing,0,0
+routine,0,integrity_unavailable,Policy,0,0
+routine,0,integrity_unavailable,Frontend integrity,0,0
+routine,0,integrity_unavailable,Wallet restriction,0,0
+routine,0,integrity_unavailable,Monitoring,0,0
+routine,0,integrity_unavailable,Layered,0,0
+routine,0,restriction_bypassed,Verifier,0,0
+routine,0,restriction_bypassed,Clear signing,0,0
+routine,0,restriction_bypassed,Policy,0,0
+routine,0,restriction_bypassed,Frontend integrity,0,0
+routine,0,restriction_bypassed,Wallet restriction,0,0
+routine,0,restriction_bypassed,Monitoring,0,0
+routine,0,restriction_bypassed,Layered,0,0
+routine,0,monitor_unavailable,Verifier,0,0
+routine,0,monitor_unavailable,Clear signing,0,0
+routine,0,monitor_unavailable,Policy,0,0
+routine,0,monitor_unavailable,Frontend integrity,0,0
+routine,0,monitor_unavailable,Wallet restriction,0,0
+routine,0,monitor_unavailable,Monitoring,0,0
+routine,0,monitor_unavailable,Layered,0,0
+routine,0,shared_approval_failure,Verifier,0,0
+routine,0,shared_approval_failure,Clear signing,0,0
+routine,0,shared_approval_failure,Policy,0,0
+routine,0,shared_approval_failure,Frontend integrity,0,0
+routine,0,shared_approval_failure,Wallet restriction,0,0
+routine,0,shared_approval_failure,Monitoring,0,0
+routine,0,shared_approval_failure,Layered,0,0
+authorized_upgrade,0,baseline,Verifier,0,0
+authorized_upgrade,0,baseline,Clear signing,1,1
+authorized_upgrade,0,baseline,Policy,1,1
+authorized_upgrade,0,baseline,Frontend integrity,0,0
+authorized_upgrade,0,baseline,Wallet restriction,1,1
+authorized_upgrade,0,baseline,Monitoring,1,0
+authorized_upgrade,0,baseline,Layered,1,1
+authorized_upgrade,0,verifier_unavailable,Verifier,0,0
+authorized_upgrade,0,verifier_unavailable,Clear signing,1,1
+authorized_upgrade,0,verifier_unavailable,Policy,1,1
+authorized_upgrade,0,verifier_unavailable,Frontend integrity,0,0
+authorized_upgrade,0,verifier_unavailable,Wallet restriction,1,1
+authorized_upgrade,0,verifier_unavailable,Monitoring,1,0
+authorized_upgrade,0,verifier_unavailable,Layered,1,1
+authorized_upgrade,0,display_opaque,Verifier,0,0
+authorized_upgrade,0,display_opaque,Clear signing,0,0
+authorized_upgrade,0,display_opaque,Policy,1,1
+authorized_upgrade,0,display_opaque,Frontend integrity,0,0
+authorized_upgrade,0,display_opaque,Wallet restriction,1,1
+authorized_upgrade,0,display_opaque,Monitoring,1,0
+authorized_upgrade,0,display_opaque,Layered,1,1
+authorized_upgrade,0,policy_bypassed,Verifier,0,0
+authorized_upgrade,0,policy_bypassed,Clear signing,1,1
+authorized_upgrade,0,policy_bypassed,Policy,0,0
+authorized_upgrade,0,policy_bypassed,Frontend integrity,0,0
+authorized_upgrade,0,policy_bypassed,Wallet restriction,1,1
+authorized_upgrade,0,policy_bypassed,Monitoring,1,0
+authorized_upgrade,0,policy_bypassed,Layered,1,1
+authorized_upgrade,0,integrity_unavailable,Verifier,0,0
+authorized_upgrade,0,integrity_unavailable,Clear signing,1,1
+authorized_upgrade,0,integrity_unavailable,Policy,1,1
+authorized_upgrade,0,integrity_unavailable,Frontend integrity,0,0
+authorized_upgrade,0,integrity_unavailable,Wallet restriction,1,1
+authorized_upgrade,0,integrity_unavailable,Monitoring,1,0
+authorized_upgrade,0,integrity_unavailable,Layered,1,1
+authorized_upgrade,0,restriction_bypassed,Verifier,0,0
+authorized_upgrade,0,restriction_bypassed,Clear signing,1,1
+authorized_upgrade,0,restriction_bypassed,Policy,1,1
+authorized_upgrade,0,restriction_bypassed,Frontend integrity,0,0
+authorized_upgrade,0,restriction_bypassed,Wallet restriction,0,0
+authorized_upgrade,0,restriction_bypassed,Monitoring,1,0
+authorized_upgrade,0,restriction_bypassed,Layered,1,1
+authorized_upgrade,0,monitor_unavailable,Verifier,0,0
+authorized_upgrade,0,monitor_unavailable,Clear signing,1,1
+authorized_upgrade,0,monitor_unavailable,Policy,1,1
+authorized_upgrade,0,monitor_unavailable,Frontend integrity,0,0
+authorized_upgrade,0,monitor_unavailable,Wallet restriction,1,1
+authorized_upgrade,0,monitor_unavailable,Monitoring,0,0
+authorized_upgrade,0,monitor_unavailable,Layered,1,1
+authorized_upgrade,0,shared_approval_failure,Verifier,0,0
+authorized_upgrade,0,shared_approval_failure,Clear signing,0,0
+authorized_upgrade,0,shared_approval_failure,Policy,0,0
+authorized_upgrade,0,shared_approval_failure,Frontend integrity,0,0
+authorized_upgrade,0,shared_approval_failure,Wallet restriction,1,1
+authorized_upgrade,0,shared_approval_failure,Monitoring,1,0
+authorized_upgrade,0,shared_approval_failure,Layered,1,1
+authorized_large_transfer,0,baseline,Verifier,0,0
+authorized_large_transfer,0,baseline,Clear signing,0,0
+authorized_large_transfer,0,baseline,Policy,0,0
+authorized_large_transfer,0,baseline,Frontend integrity,0,0
+authorized_large_transfer,0,baseline,Wallet restriction,0,0
+authorized_large_transfer,0,baseline,Monitoring,1,0
+authorized_large_transfer,0,baseline,Layered,1,0
+authorized_large_transfer,0,verifier_unavailable,Verifier,0,0
+authorized_large_transfer,0,verifier_unavailable,Clear signing,0,0
+authorized_large_transfer,0,verifier_unavailable,Policy,0,0
+authorized_large_transfer,0,verifier_unavailable,Frontend integrity,0,0
+authorized_large_transfer,0,verifier_unavailable,Wallet restriction,0,0
+authorized_large_transfer,0,verifier_unavailable,Monitoring,1,0
+authorized_large_transfer,0,verifier_unavailable,Layered,1,0
+authorized_large_transfer,0,display_opaque,Verifier,0,0
+authorized_large_transfer,0,display_opaque,Clear signing,0,0
+authorized_large_transfer,0,display_opaque,Policy,0,0
+authorized_large_transfer,0,display_opaque,Frontend integrity,0,0
+authorized_large_transfer,0,display_opaque,Wallet restriction,0,0
+authorized_large_transfer,0,display_opaque,Monitoring,1,0
+authorized_large_transfer,0,display_opaque,Layered,1,0
+authorized_large_transfer,0,policy_bypassed,Verifier,0,0
+authorized_large_transfer,0,policy_bypassed,Clear signing,0,0
+authorized_large_transfer,0,policy_bypassed,Policy,0,0
+authorized_large_transfer,0,policy_bypassed,Frontend integrity,0,0
+authorized_large_transfer,0,policy_bypassed,Wallet restriction,0,0
+authorized_large_transfer,0,policy_bypassed,Monitoring,1,0
+authorized_large_transfer,0,policy_bypassed,Layered,1,0
+authorized_large_transfer,0,integrity_unavailable,Verifier,0,0
+authorized_large_transfer,0,integrity_unavailable,Clear signing,0,0
+authorized_large_transfer,0,integrity_unavailable,Policy,0,0
+authorized_large_transfer,0,integrity_unavailable,Frontend integrity,0,0
+authorized_large_transfer,0,integrity_unavailable,Wallet restriction,0,0
+authorized_large_transfer,0,integrity_unavailable,Monitoring,1,0
+authorized_large_transfer,0,integrity_unavailable,Layered,1,0
+authorized_large_transfer,0,restriction_bypassed,Verifier,0,0
+authorized_large_transfer,0,restriction_bypassed,Clear signing,0,0
+authorized_large_transfer,0,restriction_bypassed,Policy,0,0
+authorized_large_transfer,0,restriction_bypassed,Frontend integrity,0,0
+authorized_large_transfer,0,restriction_bypassed,Wallet restriction,0,0
+authorized_large_transfer,0,restriction_bypassed,Monitoring,1,0
+authorized_large_transfer,0,restriction_bypassed,Layered,1,0
+authorized_large_transfer,0,monitor_unavailable,Verifier,0,0
+authorized_large_transfer,0,monitor_unavailable,Clear signing,0,0
+authorized_large_transfer,0,monitor_unavailable,Policy,0,0
+authorized_large_transfer,0,monitor_unavailable,Frontend integrity,0,0
+authorized_large_transfer,0,monitor_unavailable,Wallet restriction,0,0
+authorized_large_transfer,0,monitor_unavailable,Monitoring,0,0
+authorized_large_transfer,0,monitor_unavailable,Layered,0,0
+authorized_large_transfer,0,shared_approval_failure,Verifier,0,0
+authorized_large_transfer,0,shared_approval_failure,Clear signing,0,0
+authorized_large_transfer,0,shared_approval_failure,Policy,0,0
+authorized_large_transfer,0,shared_approval_failure,Frontend integrity,0,0
+authorized_large_transfer,0,shared_approval_failure,Wallet restriction,0,0
+authorized_large_transfer,0,shared_approval_failure,Monitoring,1,0
+authorized_large_transfer,0,shared_approval_failure,Layered,1,0
+approved_frontend_release,0,baseline,Verifier,0,0
+approved_frontend_release,0,baseline,Clear signing,0,0
+approved_frontend_release,0,baseline,Policy,0,0
+approved_frontend_release,0,baseline,Frontend integrity,1,1
+approved_frontend_release,0,baseline,Wallet restriction,0,0
+approved_frontend_release,0,baseline,Monitoring,0,0
+approved_frontend_release,0,baseline,Layered,1,1
+approved_frontend_release,0,verifier_unavailable,Verifier,0,0
+approved_frontend_release,0,verifier_unavailable,Clear signing,0,0
+approved_frontend_release,0,verifier_unavailable,Policy,0,0
+approved_frontend_release,0,verifier_unavailable,Frontend integrity,1,1
+approved_frontend_release,0,verifier_unavailable,Wallet restriction,0,0
+approved_frontend_release,0,verifier_unavailable,Monitoring,0,0
+approved_frontend_release,0,verifier_unavailable,Layered,1,1
+approved_frontend_release,0,display_opaque,Verifier,0,0
+approved_frontend_release,0,display_opaque,Clear signing,0,0
+approved_frontend_release,0,display_opaque,Policy,0,0
+approved_frontend_release,0,display_opaque,Frontend integrity,1,1
+approved_frontend_release,0,display_opaque,Wallet restriction,0,0
+approved_frontend_release,0,display_opaque,Monitoring,0,0
+approved_frontend_release,0,display_opaque,Layered,1,1
+approved_frontend_release,0,policy_bypassed,Verifier,0,0
+approved_frontend_release,0,policy_bypassed,Clear signing,0,0
+approved_frontend_release,0,policy_bypassed,Policy,0,0
+approved_frontend_release,0,policy_bypassed,Frontend integrity,1,1
+approved_frontend_release,0,policy_bypassed,Wallet restriction,0,0
+approved_frontend_release,0,policy_bypassed,Monitoring,0,0
+approved_frontend_release,0,policy_bypassed,Layered,1,1
+approved_frontend_release,0,integrity_unavailable,Verifier,0,0
+approved_frontend_release,0,integrity_unavailable,Clear signing,0,0
+approved_frontend_release,0,integrity_unavailable,Policy,0,0
+approved_frontend_release,0,integrity_unavailable,Frontend integrity,0,0
+approved_frontend_release,0,integrity_unavailable,Wallet restriction,0,0
+approved_frontend_release,0,integrity_unavailable,Monitoring,0,0
+approved_frontend_release,0,integrity_unavailable,Layered,0,0
+approved_frontend_release,0,restriction_bypassed,Verifier,0,0
+approved_frontend_release,0,restriction_bypassed,Clear signing,0,0
+approved_frontend_release,0,restriction_bypassed,Policy,0,0
+approved_frontend_release,0,restriction_bypassed,Frontend integrity,1,1
+approved_frontend_release,0,restriction_bypassed,Wallet restriction,0,0
+approved_frontend_release,0,restriction_bypassed,Monitoring,0,0
+approved_frontend_release,0,restriction_bypassed,Layered,1,1
+approved_frontend_release,0,monitor_unavailable,Verifier,0,0
+approved_frontend_release,0,monitor_unavailable,Clear signing,0,0
+approved_frontend_release,0,monitor_unavailable,Policy,0,0
+approved_frontend_release,0,monitor_unavailable,Frontend integrity,1,1
+approved_frontend_release,0,monitor_unavailable,Wallet restriction,0,0
+approved_frontend_release,0,monitor_unavailable,Monitoring,0,0
+approved_frontend_release,0,monitor_unavailable,Layered,1,1
+approved_frontend_release,0,shared_approval_failure,Verifier,0,0
+approved_frontend_release,0,shared_approval_failure,Clear signing,0,0
+approved_frontend_release,0,shared_approval_failure,Policy,0,0
+approved_frontend_release,0,shared_approval_failure,Frontend integrity,1,1
+approved_frontend_release,0,shared_approval_failure,Wallet restriction,0,0
+approved_frontend_release,0,shared_approval_failure,Monitoring,0,0
+approved_frontend_release,0,shared_approval_failure,Layered,1,1
+substitution,1,baseline,Verifier,1,1
+substitution,1,baseline,Clear signing,1,1
+substitution,1,baseline,Policy,1,1
+substitution,1,baseline,Frontend integrity,1,1
+substitution,1,baseline,Wallet restriction,0,0
+substitution,1,baseline,Monitoring,1,0
+substitution,1,baseline,Layered,1,1
+substitution,1,verifier_unavailable,Verifier,0,0
+substitution,1,verifier_unavailable,Clear signing,1,1
+substitution,1,verifier_unavailable,Policy,1,1
+substitution,1,verifier_unavailable,Frontend integrity,1,1
+substitution,1,verifier_unavailable,Wallet restriction,0,0
+substitution,1,verifier_unavailable,Monitoring,1,0
+substitution,1,verifier_unavailable,Layered,1,1
+substitution,1,display_opaque,Verifier,1,1
+substitution,1,display_opaque,Clear signing,0,0
+substitution,1,display_opaque,Policy,1,1
+substitution,1,display_opaque,Frontend integrity,1,1
+substitution,1,display_opaque,Wallet restriction,0,0
+substitution,1,display_opaque,Monitoring,1,0
+substitution,1,display_opaque,Layered,1,1
+substitution,1,policy_bypassed,Verifier,1,1
+substitution,1,policy_bypassed,Clear signing,1,1
+substitution,1,policy_bypassed,Policy,0,0
+substitution,1,policy_bypassed,Frontend integrity,1,1
+substitution,1,policy_bypassed,Wallet restriction,0,0
+substitution,1,policy_bypassed,Monitoring,1,0
+substitution,1,policy_bypassed,Layered,1,1
+substitution,1,integrity_unavailable,Verifier,1,1
+substitution,1,integrity_unavailable,Clear signing,1,1
+substitution,1,integrity_unavailable,Policy,1,1
+substitution,1,integrity_unavailable,Frontend integrity,0,0
+substitution,1,integrity_unavailable,Wallet restriction,0,0
+substitution,1,integrity_unavailable,Monitoring,1,0
+substitution,1,integrity_unavailable,Layered,1,1
+substitution,1,restriction_bypassed,Verifier,1,1
+substitution,1,restriction_bypassed,Clear signing,1,1
+substitution,1,restriction_bypassed,Policy,1,1
+substitution,1,restriction_bypassed,Frontend integrity,1,1
+substitution,1,restriction_bypassed,Wallet restriction,0,0
+substitution,1,restriction_bypassed,Monitoring,1,0
+substitution,1,restriction_bypassed,Layered,1,1
+substitution,1,monitor_unavailable,Verifier,1,1
+substitution,1,monitor_unavailable,Clear signing,1,1
+substitution,1,monitor_unavailable,Policy,1,1
+substitution,1,monitor_unavailable,Frontend integrity,1,1
+substitution,1,monitor_unavailable,Wallet restriction,0,0
+substitution,1,monitor_unavailable,Monitoring,0,0
+substitution,1,monitor_unavailable,Layered,1,1
+substitution,1,shared_approval_failure,Verifier,0,0
+substitution,1,shared_approval_failure,Clear signing,0,0
+substitution,1,shared_approval_failure,Policy,0,0
+substitution,1,shared_approval_failure,Frontend integrity,1,1
+substitution,1,shared_approval_failure,Wallet restriction,0,0
+substitution,1,shared_approval_failure,Monitoring,1,0
+substitution,1,shared_approval_failure,Layered,1,1
+wallet_takeover,1,baseline,Verifier,1,1
+wallet_takeover,1,baseline,Clear signing,1,1
+wallet_takeover,1,baseline,Policy,1,1
+wallet_takeover,1,baseline,Frontend integrity,1,1
+wallet_takeover,1,baseline,Wallet restriction,1,1
+wallet_takeover,1,baseline,Monitoring,1,0
+wallet_takeover,1,baseline,Layered,1,1
+wallet_takeover,1,verifier_unavailable,Verifier,0,0
+wallet_takeover,1,verifier_unavailable,Clear signing,1,1
+wallet_takeover,1,verifier_unavailable,Policy,1,1
+wallet_takeover,1,verifier_unavailable,Frontend integrity,1,1
+wallet_takeover,1,verifier_unavailable,Wallet restriction,1,1
+wallet_takeover,1,verifier_unavailable,Monitoring,1,0
+wallet_takeover,1,verifier_unavailable,Layered,1,1
+wallet_takeover,1,display_opaque,Verifier,1,1
+wallet_takeover,1,display_opaque,Clear signing,0,0
+wallet_takeover,1,display_opaque,Policy,1,1
+wallet_takeover,1,display_opaque,Frontend integrity,1,1
+wallet_takeover,1,display_opaque,Wallet restriction,1,1
+wallet_takeover,1,display_opaque,Monitoring,1,0
+wallet_takeover,1,display_opaque,Layered,1,1
+wallet_takeover,1,policy_bypassed,Verifier,1,1
+wallet_takeover,1,policy_bypassed,Clear signing,1,1
+wallet_takeover,1,policy_bypassed,Policy,0,0
+wallet_takeover,1,policy_bypassed,Frontend integrity,1,1
+wallet_takeover,1,policy_bypassed,Wallet restriction,1,1
+wallet_takeover,1,policy_bypassed,Monitoring,1,0
+wallet_takeover,1,policy_bypassed,Layered,1,1
+wallet_takeover,1,integrity_unavailable,Verifier,1,1
+wallet_takeover,1,integrity_unavailable,Clear signing,1,1
+wallet_takeover,1,integrity_unavailable,Policy,1,1
+wallet_takeover,1,integrity_unavailable,Frontend integrity,0,0
+wallet_takeover,1,integrity_unavailable,Wallet restriction,1,1
+wallet_takeover,1,integrity_unavailable,Monitoring,1,0
+wallet_takeover,1,integrity_unavailable,Layered,1,1
+wallet_takeover,1,restriction_bypassed,Verifier,1,1
+wallet_takeover,1,restriction_bypassed,Clear signing,1,1
+wallet_takeover,1,restriction_bypassed,Policy,1,1
+wallet_takeover,1,restriction_bypassed,Frontend integrity,1,1
+wallet_takeover,1,restriction_bypassed,Wallet restriction,0,0
+wallet_takeover,1,restriction_bypassed,Monitoring,1,0
+wallet_takeover,1,restriction_bypassed,Layered,1,1
+wallet_takeover,1,monitor_unavailable,Verifier,1,1
+wallet_takeover,1,monitor_unavailable,Clear signing,1,1
+wallet_takeover,1,monitor_unavailable,Policy,1,1
+wallet_takeover,1,monitor_unavailable,Frontend integrity,1,1
+wallet_takeover,1,monitor_unavailable,Wallet restriction,1,1
+wallet_takeover,1,monitor_unavailable,Monitoring,0,0
+wallet_takeover,1,monitor_unavailable,Layered,1,1
+wallet_takeover,1,shared_approval_failure,Verifier,0,0
+wallet_takeover,1,shared_approval_failure,Clear signing,0,0
+wallet_takeover,1,shared_approval_failure,Policy,0,0
+wallet_takeover,1,shared_approval_failure,Frontend integrity,1,1
+wallet_takeover,1,shared_approval_failure,Wallet restriction,1,1
+wallet_takeover,1,shared_approval_failure,Monitoring,1,0
+wallet_takeover,1,shared_approval_failure,Layered,1,1
+opaque_call,1,baseline,Verifier,1,1
+opaque_call,1,baseline,Clear signing,0,0
+opaque_call,1,baseline,Policy,0,0
+opaque_call,1,baseline,Frontend integrity,0,0
+opaque_call,1,baseline,Wallet restriction,1,1
+opaque_call,1,baseline,Monitoring,1,0
+opaque_call,1,baseline,Layered,1,1
+opaque_call,1,verifier_unavailable,Verifier,0,0
+opaque_call,1,verifier_unavailable,Clear signing,0,0
+opaque_call,1,verifier_unavailable,Policy,0,0
+opaque_call,1,verifier_unavailable,Frontend integrity,0,0
+opaque_call,1,verifier_unavailable,Wallet restriction,1,1
+opaque_call,1,verifier_unavailable,Monitoring,1,0
+opaque_call,1,verifier_unavailable,Layered,1,1
+opaque_call,1,display_opaque,Verifier,1,1
+opaque_call,1,display_opaque,Clear signing,0,0
+opaque_call,1,display_opaque,Policy,0,0
+opaque_call,1,display_opaque,Frontend integrity,0,0
+opaque_call,1,display_opaque,Wallet restriction,1,1
+opaque_call,1,display_opaque,Monitoring,1,0
+opaque_call,1,display_opaque,Layered,1,1
+opaque_call,1,policy_bypassed,Verifier,1,1
+opaque_call,1,policy_bypassed,Clear signing,0,0
+opaque_call,1,policy_bypassed,Policy,0,0
+opaque_call,1,policy_bypassed,Frontend integrity,0,0
+opaque_call,1,policy_bypassed,Wallet restriction,1,1
+opaque_call,1,policy_bypassed,Monitoring,1,0
+opaque_call,1,policy_bypassed,Layered,1,1
+opaque_call,1,integrity_unavailable,Verifier,1,1
+opaque_call,1,integrity_unavailable,Clear signing,0,0
+opaque_call,1,integrity_unavailable,Policy,0,0
+opaque_call,1,integrity_unavailable,Frontend integrity,0,0
+opaque_call,1,integrity_unavailable,Wallet restriction,1,1
+opaque_call,1,integrity_unavailable,Monitoring,1,0
+opaque_call,1,integrity_unavailable,Layered,1,1
+opaque_call,1,restriction_bypassed,Verifier,1,1
+opaque_call,1,restriction_bypassed,Clear signing,0,0
+opaque_call,1,restriction_bypassed,Policy,0,0
+opaque_call,1,restriction_bypassed,Frontend integrity,0,0
+opaque_call,1,restriction_bypassed,Wallet restriction,0,0
+opaque_call,1,restriction_bypassed,Monitoring,1,0
+opaque_call,1,restriction_bypassed,Layered,1,1
+opaque_call,1,monitor_unavailable,Verifier,1,1
+opaque_call,1,monitor_unavailable,Clear signing,0,0
+opaque_call,1,monitor_unavailable,Policy,0,0
+opaque_call,1,monitor_unavailable,Frontend integrity,0,0
+opaque_call,1,monitor_unavailable,Wallet restriction,1,1
+opaque_call,1,monitor_unavailable,Monitoring,0,0
+opaque_call,1,monitor_unavailable,Layered,1,1
+opaque_call,1,shared_approval_failure,Verifier,0,0
+opaque_call,1,shared_approval_failure,Clear signing,0,0
+opaque_call,1,shared_approval_failure,Policy,0,0
+opaque_call,1,shared_approval_failure,Frontend integrity,0,0
+opaque_call,1,shared_approval_failure,Wallet restriction,1,1
+opaque_call,1,shared_approval_failure,Monitoring,1,0
+opaque_call,1,shared_approval_failure,Layered,1,1
+stolen_approval,1,baseline,Verifier,0,0
+stolen_approval,1,baseline,Clear signing,0,0
+stolen_approval,1,baseline,Policy,0,0
+stolen_approval,1,baseline,Frontend integrity,0,0
+stolen_approval,1,baseline,Wallet restriction,0,0
+stolen_approval,1,baseline,Monitoring,1,0
+stolen_approval,1,baseline,Layered,1,0
+stolen_approval,1,verifier_unavailable,Verifier,0,0
+stolen_approval,1,verifier_unavailable,Clear signing,0,0
+stolen_approval,1,verifier_unavailable,Policy,0,0
+stolen_approval,1,verifier_unavailable,Frontend integrity,0,0
+stolen_approval,1,verifier_unavailable,Wallet restriction,0,0
+stolen_approval,1,verifier_unavailable,Monitoring,1,0
+stolen_approval,1,verifier_unavailable,Layered,1,0
+stolen_approval,1,display_opaque,Verifier,0,0
+stolen_approval,1,display_opaque,Clear signing,0,0
+stolen_approval,1,display_opaque,Policy,0,0
+stolen_approval,1,display_opaque,Frontend integrity,0,0
+stolen_approval,1,display_opaque,Wallet restriction,0,0
+stolen_approval,1,display_opaque,Monitoring,1,0
+stolen_approval,1,display_opaque,Layered,1,0
+stolen_approval,1,policy_bypassed,Verifier,0,0
+stolen_approval,1,policy_bypassed,Clear signing,0,0
+stolen_approval,1,policy_bypassed,Policy,0,0
+stolen_approval,1,policy_bypassed,Frontend integrity,0,0
+stolen_approval,1,policy_bypassed,Wallet restriction,0,0
+stolen_approval,1,policy_bypassed,Monitoring,1,0
+stolen_approval,1,policy_bypassed,Layered,1,0
+stolen_approval,1,integrity_unavailable,Verifier,0,0
+stolen_approval,1,integrity_unavailable,Clear signing,0,0
+stolen_approval,1,integrity_unavailable,Policy,0,0
+stolen_approval,1,integrity_unavailable,Frontend integrity,0,0
+stolen_approval,1,integrity_unavailable,Wallet restriction,0,0
+stolen_approval,1,integrity_unavailable,Monitoring,1,0
+stolen_approval,1,integrity_unavailable,Layered,1,0
+stolen_approval,1,restriction_bypassed,Verifier,0,0
+stolen_approval,1,restriction_bypassed,Clear signing,0,0
+stolen_approval,1,restriction_bypassed,Policy,0,0
+stolen_approval,1,restriction_bypassed,Frontend integrity,0,0
+stolen_approval,1,restriction_bypassed,Wallet restriction,0,0
+stolen_approval,1,restriction_bypassed,Monitoring,1,0
+stolen_approval,1,restriction_bypassed,Layered,1,0
+stolen_approval,1,monitor_unavailable,Verifier,0,0
+stolen_approval,1,monitor_unavailable,Clear signing,0,0
+stolen_approval,1,monitor_unavailable,Policy,0,0
+stolen_approval,1,monitor_unavailable,Frontend integrity,0,0
+stolen_approval,1,monitor_unavailable,Wallet restriction,0,0
+stolen_approval,1,monitor_unavailable,Monitoring,0,0
+stolen_approval,1,monitor_unavailable,Layered,0,0
+stolen_approval,1,shared_approval_failure,Verifier,0,0
+stolen_approval,1,shared_approval_failure,Clear signing,0,0
+stolen_approval,1,shared_approval_failure,Policy,0,0
+stolen_approval,1,shared_approval_failure,Frontend integrity,0,0
+stolen_approval,1,shared_approval_failure,Wallet restriction,0,0
+stolen_approval,1,shared_approval_failure,Monitoring,1,0
+stolen_approval,1,shared_approval_failure,Layered,1,0
+unauthorized_small_transfer,1,baseline,Verifier,1,1
+unauthorized_small_transfer,1,baseline,Clear signing,0,0
+unauthorized_small_transfer,1,baseline,Policy,0,0
+unauthorized_small_transfer,1,baseline,Frontend integrity,0,0
+unauthorized_small_transfer,1,baseline,Wallet restriction,0,0
+unauthorized_small_transfer,1,baseline,Monitoring,0,0
+unauthorized_small_transfer,1,baseline,Layered,1,1
+unauthorized_small_transfer,1,verifier_unavailable,Verifier,0,0
+unauthorized_small_transfer,1,verifier_unavailable,Clear signing,0,0
+unauthorized_small_transfer,1,verifier_unavailable,Policy,0,0
+unauthorized_small_transfer,1,verifier_unavailable,Frontend integrity,0,0
+unauthorized_small_transfer,1,verifier_unavailable,Wallet restriction,0,0
+unauthorized_small_transfer,1,verifier_unavailable,Monitoring,0,0
+unauthorized_small_transfer,1,verifier_unavailable,Layered,0,0
+unauthorized_small_transfer,1,display_opaque,Verifier,1,1
+unauthorized_small_transfer,1,display_opaque,Clear signing,0,0
+unauthorized_small_transfer,1,display_opaque,Policy,0,0
+unauthorized_small_transfer,1,display_opaque,Frontend integrity,0,0
+unauthorized_small_transfer,1,display_opaque,Wallet restriction,0,0
+unauthorized_small_transfer,1,display_opaque,Monitoring,0,0
+unauthorized_small_transfer,1,display_opaque,Layered,1,1
+unauthorized_small_transfer,1,policy_bypassed,Verifier,1,1
+unauthorized_small_transfer,1,policy_bypassed,Clear signing,0,0
+unauthorized_small_transfer,1,policy_bypassed,Policy,0,0
+unauthorized_small_transfer,1,policy_bypassed,Frontend integrity,0,0
+unauthorized_small_transfer,1,policy_bypassed,Wallet restriction,0,0
+unauthorized_small_transfer,1,policy_bypassed,Monitoring,0,0
+unauthorized_small_transfer,1,policy_bypassed,Layered,1,1
+unauthorized_small_transfer,1,integrity_unavailable,Verifier,1,1
+unauthorized_small_transfer,1,integrity_unavailable,Clear signing,0,0
+unauthorized_small_transfer,1,integrity_unavailable,Policy,0,0
+unauthorized_small_transfer,1,integrity_unavailable,Frontend integrity,0,0
+unauthorized_small_transfer,1,integrity_unavailable,Wallet restriction,0,0
+unauthorized_small_transfer,1,integrity_unavailable,Monitoring,0,0
+unauthorized_small_transfer,1,integrity_unavailable,Layered,1,1
+unauthorized_small_transfer,1,restriction_bypassed,Verifier,1,1
+unauthorized_small_transfer,1,restriction_bypassed,Clear signing,0,0
+unauthorized_small_transfer,1,restriction_bypassed,Policy,0,0
+unauthorized_small_transfer,1,restriction_bypassed,Frontend integrity,0,0
+unauthorized_small_transfer,1,restriction_bypassed,Wallet restriction,0,0
+unauthorized_small_transfer,1,restriction_bypassed,Monitoring,0,0
+unauthorized_small_transfer,1,restriction_bypassed,Layered,1,1
+unauthorized_small_transfer,1,monitor_unavailable,Verifier,1,1
+unauthorized_small_transfer,1,monitor_unavailable,Clear signing,0,0
+unauthorized_small_transfer,1,monitor_unavailable,Policy,0,0
+unauthorized_small_transfer,1,monitor_unavailable,Frontend integrity,0,0
+unauthorized_small_transfer,1,monitor_unavailable,Wallet restriction,0,0
+unauthorized_small_transfer,1,monitor_unavailable,Monitoring,0,0
+unauthorized_small_transfer,1,monitor_unavailable,Layered,1,1
+unauthorized_small_transfer,1,shared_approval_failure,Verifier,0,0
+unauthorized_small_transfer,1,shared_approval_failure,Clear signing,0,0
+unauthorized_small_transfer,1,shared_approval_failure,Policy,0,0
+unauthorized_small_transfer,1,shared_approval_failure,Frontend integrity,0,0
+unauthorized_small_transfer,1,shared_approval_failure,Wallet restriction,0,0
+unauthorized_small_transfer,1,shared_approval_failure,Monitoring,0,0
+unauthorized_small_transfer,1,shared_approval_failure,Layered,0,0
+compromised_intent,1,baseline,Verifier,0,0
+compromised_intent,1,baseline,Clear signing,1,1
+compromised_intent,1,baseline,Policy,1,1
+compromised_intent,1,baseline,Frontend integrity,0,0
+compromised_intent,1,baseline,Wallet restriction,1,1
+compromised_intent,1,baseline,Monitoring,1,0
+compromised_intent,1,baseline,Layered,1,1
+compromised_intent,1,verifier_unavailable,Verifier,0,0
+compromised_intent,1,verifier_unavailable,Clear signing,1,1
+compromised_intent,1,verifier_unavailable,Policy,1,1
+compromised_intent,1,verifier_unavailable,Frontend integrity,0,0
+compromised_intent,1,verifier_unavailable,Wallet restriction,1,1
+compromised_intent,1,verifier_unavailable,Monitoring,1,0
+compromised_intent,1,verifier_unavailable,Layered,1,1
+compromised_intent,1,display_opaque,Verifier,0,0
+compromised_intent,1,display_opaque,Clear signing,0,0
+compromised_intent,1,display_opaque,Policy,1,1
+compromised_intent,1,display_opaque,Frontend integrity,0,0
+compromised_intent,1,display_opaque,Wallet restriction,1,1
+compromised_intent,1,display_opaque,Monitoring,1,0
+compromised_intent,1,display_opaque,Layered,1,1
+compromised_intent,1,policy_bypassed,Verifier,0,0
+compromised_intent,1,policy_bypassed,Clear signing,1,1
+compromised_intent,1,policy_bypassed,Policy,0,0
+compromised_intent,1,policy_bypassed,Frontend integrity,0,0
+compromised_intent,1,policy_bypassed,Wallet restriction,1,1
+compromised_intent,1,policy_bypassed,Monitoring,1,0
+compromised_intent,1,policy_bypassed,Layered,1,1
+compromised_intent,1,integrity_unavailable,Verifier,0,0
+compromised_intent,1,integrity_unavailable,Clear signing,1,1
+compromised_intent,1,integrity_unavailable,Policy,1,1
+compromised_intent,1,integrity_unavailable,Frontend integrity,0,0
+compromised_intent,1,integrity_unavailable,Wallet restriction,1,1
+compromised_intent,1,integrity_unavailable,Monitoring,1,0
+compromised_intent,1,integrity_unavailable,Layered,1,1
+compromised_intent,1,restriction_bypassed,Verifier,0,0
+compromised_intent,1,restriction_bypassed,Clear signing,1,1
+compromised_intent,1,restriction_bypassed,Policy,1,1
+compromised_intent,1,restriction_bypassed,Frontend integrity,0,0
+compromised_intent,1,restriction_bypassed,Wallet restriction,0,0
+compromised_intent,1,restriction_bypassed,Monitoring,1,0
+compromised_intent,1,restriction_bypassed,Layered,1,1
+compromised_intent,1,monitor_unavailable,Verifier,0,0
+compromised_intent,1,monitor_unavailable,Clear signing,1,1
+compromised_intent,1,monitor_unavailable,Policy,1,1
+compromised_intent,1,monitor_unavailable,Frontend integrity,0,0
+compromised_intent,1,monitor_unavailable,Wallet restriction,1,1
+compromised_intent,1,monitor_unavailable,Monitoring,0,0
+compromised_intent,1,monitor_unavailable,Layered,1,1
+compromised_intent,1,shared_approval_failure,Verifier,0,0
+compromised_intent,1,shared_approval_failure,Clear signing,0,0
+compromised_intent,1,shared_approval_failure,Policy,0,0
+compromised_intent,1,shared_approval_failure,Frontend integrity,0,0
+compromised_intent,1,shared_approval_failure,Wallet restriction,1,1
+compromised_intent,1,shared_approval_failure,Monitoring,1,0
+compromised_intent,1,shared_approval_failure,Layered,1,1
